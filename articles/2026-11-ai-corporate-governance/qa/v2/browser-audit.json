@@ -1,0 +1,141 @@
+[
+  {
+    "width": 375,
+    "documentWidth": 375,
+    "articleWidth": 375,
+    "images": [
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      }
+    ],
+    "tables": [
+      {
+        "width": 351,
+        "scroll": 351,
+        "client": 351
+      },
+      {
+        "width": 351,
+        "scroll": 351,
+        "client": 351
+      },
+      {
+        "width": 351,
+        "scroll": 351,
+        "client": 351
+      }
+    ],
+    "bad": [],
+    "headings": 12,
+    "inlineOnly": true,
+    "bodyFont": "16px",
+    "lineHeight": "28px",
+    "copyStatus": "正文已选中，请按⌘C复制。",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "articleWidth": 375,
+    "images": [
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      }
+    ],
+    "tables": [
+      {
+        "width": 351,
+        "scroll": 351,
+        "client": 351
+      },
+      {
+        "width": 351,
+        "scroll": 351,
+        "client": 351
+      },
+      {
+        "width": 351,
+        "scroll": 351,
+        "client": 351
+      }
+    ],
+    "bad": [],
+    "headings": 12,
+    "inlineOnly": true,
+    "bodyFont": "16px",
+    "lineHeight": "28px",
+    "errors": []
+  },
+  {
+    "width": 720,
+    "documentWidth": 720,
+    "articleWidth": 720,
+    "images": [
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      },
+      {
+        "ok": true,
+        "width": 1440
+      }
+    ],
+    "tables": [
+      {
+        "width": 696,
+        "scroll": 696,
+        "client": 696
+      },
+      {
+        "width": 696,
+        "scroll": 696,
+        "client": 696
+      },
+      {
+        "width": 696,
+        "scroll": 696,
+        "client": 696
+      }
+    ],
+    "bad": [],
+    "headings": 12,
+    "inlineOnly": true,
+    "bodyFont": "16px",
+    "lineHeight": "28px",
+    "errors": []
+  }
+]
