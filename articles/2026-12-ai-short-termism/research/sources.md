@@ -8,3 +8,12 @@
 4. OpenAI (2024-08-06). [Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/). 格式约束从有效 JSON 到按指定结构生成。只说明部分操作能内置，不能保证字段内容正确，也没有测量学习时间。
 5. Brynjolfsson, E., Li, D., & Raymond, L. (2025). [Generative AI at Work](https://doi.org/10.1093/qje/qjae044). Quarterly Journal of Economics, 140(2), 889–942. 分阶段引入助手，5,172 名客服，每小时解决问题数平均提高 15%。不能据此估计提前学习某种技巧的收益。
 6. Bastani, H., et al. (2025). [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). PNAS, 122(26), e2422633122. 高中数学现场实验中，通用界面组撤去辅助后考试表现相对对照组低约 17%，有教学引导时负效应大幅缓解。不可推广为所有 AI 辅助学习均有害。
+
+## 2026-12-14 纯文字稿增补
+
+- 冯骥（@Yocar-冯骥）12 月 12 日微博，第 4、5 条据用户截图，与[澎湃新闻转引](https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvm3623615.shtml)及[21 世纪经济报道转引](https://finance.sina.com.cn/roll/2026-12-14/doc-inkczzwq4134235.shtml)交叉核对。未取得原帖直链。截图只作引文来源，不归档私人路径或原图。未见“大睡理论”命名依据，作为本文思想实验。
+- [Becker 1962](https://www.nber.org/books-and-chapters/investment-human-beings/investment-human-capital-theoretical-analysis) 人力资本投资框架。
+- [Jacobs 2007](https://doi.org/10.1016/j.labeco.2007.06.008) 既有教育投资期权研究，不能宣称本文首创延迟学习理论。
+- [Deming 与 Noray 2020](https://doi.org/10.1093/qje/qjaa021) 技能要求变化与经验回报，不推断 AI 时代整体趋势。
+- [客服论文正文](https://academic.oup.com/qje/article/140/2/889/7990658) 引言核对两个月与超过六个月工龄比较和停机观察。数学实验见上方第 6 条，48% 与 −17% 为相对对照组变化，非百分点。
+- 式（4）复核。无消息时最小净成本减去有完全消息时的期望净成本，等于 min(C−B,(1−p)C)−(1−p)(C−B)。对 C=10、B=2 或 6、p 从 0 到 1 每次增加 0.01 逐项验证。五组预览价值依次为 0.4、1.6、1.2、0.8、0.2 分钟及 0.2、0.8、1.6、2.4、0.6 分钟。固定价格下购买意愿可能出现平台区间。演算与拟议实验均非实测。
